@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/scpolya-logo-dark.png">
+    <img src="docs/assets/scpolya-logo.png" alt="scPolyA logo" width="220">
+  </picture>
+</p>
+
 # scPolyA
 
 scPolyA is a toolkit for identifying and quantifying poly(A) sites (PAS) and

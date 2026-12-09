@@ -45,18 +45,18 @@ SHELL_CSS = """
 }
 
 .product-brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 6px;
-  background: var(--sp-ink);
-  color: var(--sp-surface);
-  font-family: var(--sp-font-serif);
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1;
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+}
+
+.product-brand-mark-dark,
+.product-dark .product-brand-mark-light {
+  display: none !important;
+}
+
+.product-dark .product-brand-mark-dark {
+  display: block !important;
 }
 
 .product-brand-wordmark {

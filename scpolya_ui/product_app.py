@@ -120,6 +120,14 @@ def register_product_static_files() -> None:
             local_file=str(static_dir / "empty.fai"),
             url_path="/_scpolya_empty.fai",
         )
+        app.add_static_file(
+            local_file=str(static_dir / "scpolya-mark.png"),
+            url_path="/_scpolya_mark.png",
+        )
+        app.add_static_file(
+            local_file=str(static_dir / "scpolya-mark-dark.png"),
+            url_path="/_scpolya_mark_dark.png",
+        )
     if vendor_dir.exists():
         app.add_static_files("/_scpolya_vendor", str(vendor_dir))
 
@@ -220,4 +228,5 @@ def main(argv: list[str] | None = None) -> None:
         reload=args.reload,
         show=not args.no_browser,
         title=APP_TITLE,
+        favicon=PACKAGE_ROOT / "static" / "favicon.png",
     )

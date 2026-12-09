@@ -70,7 +70,8 @@ def render_product_shell(
         with ui.element("div").classes("product-shell"):
             with ui.column().classes("product-sidebar"):
                 with ui.row().classes("product-sidebar-brand w-full"):
-                    ui.label("p").classes("product-brand-mark")
+                    ui.image("/_scpolya_mark.png").classes("product-brand-mark product-brand-mark-light").props('alt="" no-spinner no-transition')
+                    ui.image("/_scpolya_mark_dark.png").classes("product-brand-mark product-brand-mark-dark").props('alt="" no-spinner no-transition')
                     ui.label("scpolyA").classes("product-brand-wordmark")
                 with ui.column().classes("product-workspace-card w-full"):
                     ui.label(state.t("shell.workspace")).classes("product-workspace-card-label")
