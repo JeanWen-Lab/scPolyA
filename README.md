@@ -234,6 +234,10 @@ If you use scPolyA, please cite:
 
 > <CITATION PLACEHOLDER>
 
+## Acknowledgements
+
+This work was supported by the Australian Research Council (ARC) Centre of Excellence for the Mathematical Analysis of Cellular Systems (MACSYS, CE230100001).
+
 ## License
 
 scPolyA, including the DeepCPS module and the DeepCPS model weights, is released under the [MIT License](LICENSE).
